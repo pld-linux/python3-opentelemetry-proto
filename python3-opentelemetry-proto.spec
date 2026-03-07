@@ -5,13 +5,13 @@
 Summary:	OpenTelemetry Python Proto
 Summary(pl.UTF-8):	Protokół OpenTelemetry dla Pythona
 Name:		python3-opentelemetry-proto
-Version:	1.39.1
+Version:	1.40.0
 Release:	1
 License:	Apache v2.0
 Group:		Libraries/Python
 #Source0Download: https://pypi.org/simple/opentelemetry-proto/
 Source0:	https://files.pythonhosted.org/packages/source/o/opentelemetry-proto/opentelemetry_proto-%{version}.tar.gz
-# Source0-md5:	7c08c483d7ef60bdf25d5ef1f1d9fc8f
+# Source0-md5:	ea123fe27e82f86431edf95a913ee588
 URL:		https://pypi.org/project/opentelemetry-proto/
 BuildRequires:	python3-build
 BuildRequires:	python3-hatchling
@@ -25,7 +25,7 @@ BuildRequires:	rpm-pythonprov
 BuildRequires:	rpmbuild(macros) >= 2.044
 Requires:	python3-modules >= 1:3.9
 # (not strictly required, but for top dir and to keep versions in sync)
-Requires:	python3-opentelemetry-api = 1.39.1
+Requires:	python3-opentelemetry-api = 1.40.0
 BuildArch:	noarch
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
